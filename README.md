@@ -7,7 +7,7 @@ Build a "campus event booking web app" that enables students to discover, book, 
 | Role | Name | GitHub |
 |------|------|--------|
 | Product Owner | Biruk Ab. | dimebiruk7 |
-| Scrum Master | Ebrahim A.| ebrahimali4929-eng |
+| Scrum Master | Ebrahim A.| Ebrahim-codes |
 | Developer (Team A) | Biruktawit E. | Birukti12 |
 | Developer (Team B) | Edlawit N. | Edlawitnureleg
 | Developer (Team B) | Bisrat M. | bisrat21126|
